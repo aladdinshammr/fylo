@@ -6,6 +6,7 @@ module.exports = {
     "./js/**/*.js", // Scan any JavaScript files where you might toggle classes
     "./src/**/*.{html,js}", // If you have a src folder, scan that too
   ],
+  darkMode: "class",
   theme: {
     extend: {
       colors: {
